@@ -56,7 +56,7 @@ An evidence-based **threat intelligence platform** for analysing suspicious URLs
 
 **Technology Stack:** Python · FastAPI · JavaScript · REST APIs
 
-🌐 **Live Demo:** [Explore ThreatLens](YOUR_LIVE_PROJECT_URL)
+🌐 **Live Demo:**https://threatlens-mocha.vercel.app/
 
-💻 **Repository:** [View on GitHub](YOUR_THREATLENS_REPOSITORY_URL)
+💻 **Repository:** 
 
