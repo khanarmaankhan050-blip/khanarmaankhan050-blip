@@ -60,14 +60,3 @@ An evidence-based **threat intelligence platform** for analysing suspicious URLs
 
 💻 **Repository:** [View on GitHub](YOUR_THREATLENS_REPOSITORY_URL)
 
----
-
-### 🤝 Connect With Me
-
-\<p align="left">   \<a href="[https://www.linkedin.com/in/armaan-khan-988824375/](https://www.linkedin.com/in/armaan-khan-988824375/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/khanarmaankhan050-blip](https://github.com/khanarmaankhan050-blip)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; \<b>🔐 Building. Analysing. Securing.\</b>
-\</p>
